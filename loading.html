@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Mind Space</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5dc;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px 80px;
+            max-width: 600px;
+            background: #000000;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            color: #d4a853;
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin-bottom: 60px;
+            letter-spacing: 0.5px;
+            
+        }
+
+        .yes-button {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 50%, #2d5a4a 100%);
+            border: none;
+            color: white;
+            font-size: 2.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .yes-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .yes-button:active {
+            transform: scale(0.98);
+        }
+
+        .yes-button::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .yes-button:hover::before {
+            opacity: 1;
+        }
+
+        .emoji {
+            font-size: 1.5rem;
+            margin-left: 5px;
+        }
+
+        /* 鼠标跟随表情 */
+        .cursor-follower {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            font-size: 2rem;
+            transition: transform 0.1s ease-out;
+            filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.3));
+        }
+
+        /* 移动端优化 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+                margin: 20px;
+                max-width: 100%;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .subtitle {
+                font-size: 0.95rem;
+                margin-bottom: 40px;
+            }
+
+            .yes-button {
+                width: 140px;
+                height: 140px;
+                font-size: 2rem;
+            }
+
+            .cursor-follower {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+                margin: 15px;
+                border-radius: 15px;
+            }
+
+            h1 {
+                font-size: 1.2rem;
+                letter-spacing: 0.5px;
+            }
+
+            .subtitle {
+                font-size: 0.85rem;
+                margin-bottom: 30px;
+            }
+
+            .yes-button {
+                width: 120px;
+                height: 120px;
+                font-size: 1.6rem;
+            }
+
+            .cursor-follower {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 鼠标跟随表情 -->
+    <div class="cursor-follower" id="cursorEmoji">☺️</div>
+
+    <div class="container">
+        <h1>Take a Deep Breath — You're in a Safe Space.</h1>
+        <p class="subtitle">Do you want to know more about your mental?</p>
+        <a href="index.html" class="yes-button">
+            YES
+        </a>
+    </div>
+
+    <script>
+        // 鼠标跟随表情
+        const cursorEmoji = document.getElementById('cursorEmoji');
+
+        document.addEventListener('mousemove', (e) => {
+            cursorEmoji.style.left = e.clientX + 15 + 'px';
+            cursorEmoji.style.top = e.clientY + 15 + 'px';
+        });
+    </script>
+</body>
+
+</html>

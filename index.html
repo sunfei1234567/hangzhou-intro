@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hangzhou Tourism Website - Explore the paradise city of Hangzhou's West Lake beauty, local cuisine, tea culture and modern charm">
+    <meta name="keywords" content="Hangzhou,West Lake,tourism,food,Longjing tea,culture">
+    <title>Paradise on Earth · Hangzhou | Hangzhou Tourism</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">HANGZHOU</span>
+                <span class="logo-sub">PARADISE</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#attractions" class="nav-link">Attractions</a></li>
+                <li><a href="#food" class="nav-link">Cuisine</a></li>
+                <li><a href="#culture" class="nav-link">Culture</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-slider">
+                <div class="hero-slide active"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/001.jpg');">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Paradise on Earth · Hangzhou</h1>
+                        <p class="hero-subtitle">East or west, Hangzhou is best</p>
+                        <div class="hero-buttons">
+                            <a href="#attractions" class="btn btn-primary">Explore Hangzhou</a>
+                            <a href="#video" class="btn btn-secondary">Watch Video</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <section class="quick-links">
+            <div class="container">
+                <div class="quick-grid">
+                    <a href="#attractions" class="quick-card">
+                        <div class="quick-icon"><i class="fas fa-landmark"></i></div>
+                        <h3>Attractions</h3>
+                        <p>Discover Hangzhou's natural beauty</p>
+                    </a>
+                    <a href="#food" class="quick-card">
+                        <div class="quick-icon"><i class="fas fa-utensils"></i></div>
+                        <h3>Cuisine</h3>
+                        <p>Taste authentic Hangzhou dishes</p>
+                    </a>
+                    <a href="#culture" class="quick-card">
+                        <div class="quick-icon"><i class="fas fa-theater-masks"></i></div>
+                        <h3>Culture</h3>
+                        <p>Experience thousand-year heritage</p>
+                    </a>
+                    <a href="#map" class="quick-card">
+                        <div class="quick-icon"><i class="fas fa-map"></i></div>
+                        <h3>Map</h3>
+                        <p>Plan your journey</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="attractions" id="attractions">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Attractions</span>
+                    <h2 class="section-title">Featured Attractions</h2>
+                    <p class="section-desc">Explore Hangzhou's most captivating scenery</p>
+                </div>
+                <div class="attractions-grid">
+                    <div class="attraction-card reveal">
+                        <div class="card-image">
+                            <img src="images/002.jpg"
+                                alt="Panoramic view of West Lake in Hangzhou, with calm waters reflecting distant mountains and weeping willows along the shoreline at sunset"
+                                loading="lazy">
+                            <div class="card-overlay">
+                                <span class="card-tag">World Heritage</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">West Lake</h3>
+                            <p class="card-text">World Cultural Heritage, the picturesque lake and mountain scenery that
+                                makes Hangzhou famous.</p>
+                            <div class="card-info">
+                                <span class="info-item"><i class="fas fa-map-marker-alt"></i> West Lake District</span>
+                                <span class="info-item"><i class="fas fa-ticket-alt"></i> Free</span>
+                            </div>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="attraction-card reveal">
+                        <div class="card-image">
+                            <img src="images/003.jpg"
+                                alt="The Grand Hall of Lingyin Temple in Hangzhou, featuring traditional Chinese architecture with yellow walls and black tiled roof"
+                                loading="lazy">
+                            <div class="card-overlay">
+                                <span class="card-tag">Ancient Temple</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Lingyin Temple</h3>
+                            <p class="card-text">Founded in Eastern Jin Dynasty, a famous ancient temple with exquisite
+                                stone carvings at Feilai Peak.</p>
+                            <div class="card-info">
+                                <span class="info-item"><i class="fas fa-map-marker-alt"></i> Lingyin Road</span>
+                                <span class="info-item"><i class="fas fa-ticket-alt"></i> ¥75</span>
+                            </div>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="attraction-card reveal">
+                        <div class="card-image">
+                            <img src="images/004.jpg"
+                                alt="Xixi National Wetland Park in Hangzhou, featuring a network of waterways lined with swaying reeds"
+                                loading="lazy">
+                            <div class="card-overlay">
+                                <span class="card-tag">Urban Oasis</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Xixi Wetland</h3>
+                            <p class="card-text">National Wetland Park, "Hangzhou's Kidney", experience the beauty of
+                                pristine nature.</p>
+                            <div class="card-info">
+                                <span class="info-item"><i class="fas fa-map-marker-alt"></i> West Lake District</span>
+                                <span class="info-item"><i class="fas fa-ticket-alt"></i> ¥80</span>
+                            </div>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="attraction-card reveal">
+                        <div class="card-image">
+                            <img src="images/005.jpg"
+                                alt="Aerial view of Qiandao Lake near Hangzhou, with verdant islands scattered across crystal-clear turquoise waters"
+                                loading="lazy">
+                            <div class="card-overlay">
+                                <span class="card-tag">Crystal Waters</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Qiandao Lake</h3>
+                            <p class="card-text">1078 emerald islands scattered across crystal-clear waters, a perfect
+                                resort destination.</p>
+                            <div class="card-info">
+                                <span class="info-item"><i class="fas fa-map-marker-alt"></i> Chun'an County</span>
+                                <span class="info-item"><i class="fas fa-ticket-alt"></i> ¥150</span>
+                            </div>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-footer reveal">
+                    <a href="#" class="btn btn-outline">View All Attractions</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="impression">
+            <div class="container">
+                <div class="impression-content reveal-left">
+                    <span class="section-tag">Impression</span>
+                    <h2 class="section-title">Hangzhou Impression</h2>
+                    <blockquote class="impression-quote">
+                        "East or west, Hangzhou is best<br>
+                        A city that captures hearts forever"
+                        <cite>— Ancient Wisdom</cite>
+                    </blockquote>
+                    <p class="impression-text">
+                        Hangzhou, a city you never want to leave. Here you'll find the beauty of West Lake,
+                        the Zen spirit of Lingyin Temple, and the fragrance of Longjing tea.
+                        A perfect blend of ancient history and modern civilization,
+                        where poetic living meets innovative entrepreneurship.
+                    </p>
+                    <div class="impression-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">World Heritage Sites</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10</span>
+                            <span class="stat-label">West Lake Ten Scenes</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2000+</span>
+                            <span class="stat-label">Years of History</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="impression-image reveal-right">
+                    <img src="images/006.jpg"
+                        alt="Traditional Chinese garden scenery in Hangzhou with white walls, black tiles, and peaceful water reflection">
+                </div>
+            </div>
+        </section>
+
+        <section class="food" id="food">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Cuisine</span>
+                    <h2 class="section-title">Hangzhou Cuisine</h2>
+                    <p class="section-desc">Taste thousand-year heritage of Jiangnan flavors</p>
+                </div>
+                <div class="food-grid">
+                    <div class="food-card reveal">
+                        <div class="food-image">
+                            <img src="images/007.jpg"
+                                alt="West Lake Vinegar Fish (Xihu Cuyu), a traditional Hangzhou dish featuring a whole fish glazed with sweet and sour sauce"
+                                loading="lazy">
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-title">West Lake Vinegar Fish</h3>
+                            <p class="food-desc">Tender and sweet-sour, signature Hangzhou dish</p>
+                            <div class="food-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">4.5/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="food-card reveal">
+                        <div class="food-image">
+                            <img src="images/008.jpg"
+                                alt="Dongpo Pork, a signature Hangzhou dish of braised pork belly in rich soy sauce, served in a small clay pot"
+                                loading="lazy">
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-title">Dongpo Pork</h3>
+                            <p class="food-desc">Tender and flavorful, rich but not greasy</p>
+                            <div class="food-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.8/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="food-card reveal">
+                        <div class="food-image">
+                            <img src="images/009.jpg"
+                                alt="Longjing Shrimp, a delicate Hangzhou dish featuring fresh shrimp cooked with Longjing tea leaves"
+                                loading="lazy">
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-title">Longjing Shrimp</h3>
+                            <p class="food-desc">Fragrant with tea aroma, fresh and elegant</p>
+                            <div class="food-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.7/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="food-card reveal">
+                        <div class="food-image">
+                            <img src="images/010.jpg"
+                                alt="Pian Er Chuan, a traditional Hangzhou noodle dish with preserved vegetables and bamboo shoots"
+                                loading="lazy">
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-title">Pian Er Chuan</h3>
+                            <p class="food-desc">Hangzhou specialty, classic noodle dish</p>
+                            <div class="food-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">4.4/5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="culture" id="culture">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Culture</span>
+                    <h2 class="section-title">Cultural Experience</h2>
+                    <p class="section-desc">Experience the profound thousand-year cultural heritage</p>
+                </div>
+                <div class="culture-grid">
+                    <div class="culture-card culture-card-large reveal">
+                        <div class="culture-image">
+                            <img src="images/011.jpg"
+                                alt="Terraced Longjing tea plantation in Hangzhou with rows of vibrant green tea bushes stretching across the hillsides"
+                                loading="lazy">
+                        </div>
+                        <div class="culture-content">
+                            <span class="culture-tag">Tea Culture</span>
+                            <h3 class="culture-title">Longjing Tea Culture</h3>
+                            <p class="culture-text">
+                                West Lake Longjing, the finest of China's ten famous teas. Experience tea picking,
+                                processing, and tasting in Longjing tea gardens, feel the charm of thousand-year tea
+                                culture.
+                            </p>
+                            <a href="#" class="btn btn-outline-light">Experience Tea Culture</a>
+                        </div>
+                    </div>
+                    <div class="culture-card reveal">
+                        <div class="culture-image">
+                            <img src="images/012.jpg"
+                                alt="Exquisite Hangzhou embroidery artwork featuring traditional Chinese floral and bird motifs"
+                                loading="lazy">
+                        </div>
+                        <div class="culture-content">
+                            <span class="culture-tag">Intangible Heritage</span>
+                            <h3 class="culture-title">Hangzhou Embroidery</h3>
+                            <p class="culture-text">National intangible cultural heritage, exquisite embroidery
+                                craftsmanship.</p>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                    <div class="culture-card reveal">
+                        <div class="culture-image">
+                            <img src="images/013.png"
+                                alt="Traditional Chinese museum interior showcasing ancient artifacts and cultural heritage"
+                                loading="lazy">
+                        </div>
+                        <div class="culture-content">
+                            <span class="culture-tag">Museum</span>
+                            <h3 class="culture-title">Liangzhu Museum</h3>
+                            <p class="culture-text">Explore the mysteries of 5000-year Liangzhu civilization.</p>
+                            <a href="#" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seasons">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Four Seasons</span>
+                    <h2 class="section-title">Four Seasons of Hangzhou</h2>
+                    <p class="section-desc">Each season brings its unique beauty</p>
+                </div>
+                <div class="seasons-slider">
+                    <div class="season-card reveal">
+                        <div class="season-image"
+                            style="background-image: url('./images/014.jpg'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="season-content">
+                            <h3>Spring · Peach & Willow in Bloom</h3>
+                            <p>Dawn on the Su Causeway, peach blossoms in full bloom</p>
+                        </div>
+                    </div>
+                    <div class="season-card reveal">
+                        <div class="season-image"
+                            style="background-image: url('./images/015.png'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="season-content">
+                            <h3>Summer · Fragrant Lotus Everywhere</h3>
+                            <p>Lotus in the Breeze at Crooked Courtyard, pond full of fragrance</p>
+                        </div>
+                    </div>
+                    <div class="season-card reveal">
+                        <div class="season-image"
+                            style="background-image: url('./images/016.jpg'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="season-content">
+                            <h3>Autumn · Osmanthus Fragrance</h3>
+                            <p>Rain of osmanthus at Manjuelong, golden osmanthus scent</p>
+                        </div>
+                    </div>
+                    <div class="season-card reveal">
+                        <div class="season-image"
+                            style="background-image: url('./images/017.webp'); background-size: cover; background-position: center;">
+                        </div>
+                        <div class="season-content">
+                            <h3>Winter · Melting Snow on Broken Bridge</h3>
+                            <p>Silver-clad landscape, full of poetic atmosphere</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section" id="map">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Map</span>
+                    <h2 class="section-title">Hangzhou Location</h2>
+                    <p class="section-desc">Explore Hangzhou's geographical location and transportation routes</p>
+                </div>
+                <div class="map-container reveal">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.814456093693!2d120.15507031541706!3d30.27408598179518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x344c8149c3e45d4b%3A0x3f1c0e2e7b5e5f5e!2sHangzhou%2C%20Zhejiang%2C%20China!5e0!3m2!1sen!2sus!4v1640000000000!5m2!1sen!2sus"
+                        width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content reveal">
+                    <h2 class="newsletter-title">Subscribe to Our Newsletter</h2>
+                    <p class="newsletter-text">Get the latest Hangzhou tourism news and exclusive offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">HANGZHOU</span>
+                        <span class="logo-sub">PARADISE</span>
+                    </a>
+                    <p class="footer-desc">
+                        Paradise on Earth, poetic Hangzhou. Explore West Lake's beauty, taste Hangzhou cuisine,
+                        experience thousand-year culture.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="微信"><i class="fab fa-weixin"></i></a>
+                        <a href="#" class="social-link" aria-label="微博"><i class="fab fa-weibo"></i></a>
+                        <a href="#" class="social-link" aria-label="抖音"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link" aria-label="小红书"><i class="fas fa-book"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#attractions">Attractions</a></li>
+                        <li><a href="#food">Cuisine</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                        <li><a href="#">Travel Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Practical Info</h4>
+                    <ul>
+                        <li><a href="#">Transportation</a></li>
+                        <li><a href="#">Accommodation</a></li>
+                        <li><a href="#">Best Season</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Hangzhou, Zhejiang Province</p>
+                    <p><i class="fas fa-phone"></i> +86 571-12345678</p>
+                    <p><i class="fas fa-envelope"></i> info@hangzhou.com</p>
+
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hangzhou Tourism Website. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
